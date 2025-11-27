@@ -1,18 +1,18 @@
-# 🤖 Chatbot Personnalisé avec N8N - Projet d'Apprentissage
-## 📋 À Propos du Projet
+#  Chatbot Personnalisé avec N8N - Projet d'Apprentissage
+##  À Propos du Projet
 Ce projet documente ma découverte et mon expérimentation avec **N8N.io** pour créer un chatbot intelligent.Ce mini-projet m'a permis d'explorer les capacités des workflows conversationnels et l'intégration des LLMs (Large Language Models).
-## 🎯 Objectifs
+##  Objectifs
 - **Phase 1** : Créer un chatbot simple sans RAG 
 - **Phase 2** : Intégrer le RAG pour des réponses contextuelles (en cours)
 - Apprendre N8N et les workflows d'automatisation
 - Comprendre l'architecture des agents IA conversationnels
-## 🛠️ Stack Technique
+##  Stack Technique
 - **N8N.io** - Plateforme d'automatisation workflow
 - **Groq** - Provider LLM (Llama 3.1 8B-instant)
 - **Chat Trigger** - Interface conversationnelle
 - **Simple Memory** - Gestion de la mémoire de conversation
-## 🏗️ Architecture du Workflow
-### Phase 1 : Chatbot Sans RAG (✅ Complété)
+##  Architecture du Workflow
+### Phase 1 : Chatbot Sans RAG ( Complété)
 [Chat Trigger] → [Code JavaScript] → [AI Agent] → [Réponse]
                                           ↓
                                    [Groq Chat Model]
@@ -55,8 +55,10 @@ return {
    - Stockage en mémoire N8N
    - Pas de credentials requises
    - Maintien du contexte conversationnel
-## 🎨 Exemples de Prompts Système Testés
-### Prompt 1 : Assistant Support Client Générique
+## Prompts Système Testés
+### Prompt 1 : Assistant Support 
+<img width="456" height="285" alt="Capture d&#39;écran 2025-11-27 130413" src="https://github.com/user-attachments/assets/b0571f63-911d-4927-8b7b-dba7651c329c" />
+
 ```
 # IDENTITE
 Tu es un assistant support pour trabelsi amira.
@@ -82,16 +84,18 @@ j'ai inséré quelques informations à propos de moi,mon niveau,mes projets acad
 ```
 
 
-## 📸 Captures d'Écran
+##  Captures d'Écran
 
 ### 1. Configuration Initiale
-![N8N Homepage](screenshots/n8n-homepage.png)
+<img width="1912" height="964" alt="Capture d&#39;écran 2025-11-27 094959" src="https://github.com/user-attachments/assets/360b7e34-081a-43ae-a1b1-a360b3ddd175" />
+
 *Interface d'accueil de N8N avec l'option "Try an AI workflow"*
 ### 3. Création du Workflow
 ![Empty Workflow](screenshots/empty-workflow.png)
 *Canvas vide avec options "Add first step" ou "Build with AI"*
 ### 4. Configuration Chat Trigger
-![Chat Trigger Config](screenshots/chat-trigger-config.png)
+<img width="1919" height="916" alt="Capture d&#39;écran 2025-11-27 100926" src="https://github.com/user-attachments/assets/c31d6b45-8156-45cb-82d9-eea42d836cab" />
+
 *Paramètres du trigger avec webhook URL et message initial*
 
 ### 5. Sélection des Nodes
@@ -99,45 +103,54 @@ j'ai inséré quelques informations à propos de moi,mon niveau,mes projets acad
 *Liste des nodes disponibles : AI Agent, OpenAI, Chat Memory Manager, etc.*
 
 ### 6. Configuration AI Agent
-![AI Agent Setup](screenshots/ai-agent-config.png)
+<img width="1919" height="932" alt="Capture d&#39;écran 2025-11-27 102535" src="https://github.com/user-attachments/assets/82c1aee2-7d99-41df-9141-7e22003d4558" />
+
 *Configuration de l'AI Agent avec prompt système*
 
 ### 7. Configuration Groq
-![Groq Setup](screenshots/groq-credentials.png)
+<img width="1918" height="923" alt="Capture d&#39;écran 2025-11-27 102744" src="https://github.com/user-attachments/assets/9473c586-0a55-413f-a348-78a4811c53be" />
+
 *Configuration des credentials Groq avec API Key*
+<img width="1336" height="722" alt="Capture d&#39;écran 2025-11-27 102933" src="https://github.com/user-attachments/assets/dae13ce9-1a59-4448-a1dc-0a7ce70a1afe" />
 
-![Groq API Key](screenshots/groq-api-key.png)
 *Génération de la clé API sur console.groq.com*
+<img width="1904" height="977" alt="Capture d&#39;écran 2025-11-27 103112" 0src="https://github.com/user-attachments/assets/0cae6192-c221-4464-a92d-5825d25945b4" />
 
-![Groq Model Selection](screenshots/groq-model.png)
+<img width="1898" height="914" alt="Capture d&#39;écran 2025-11-27 103659" src="https://github.com/user-attachments/assets/35daaf1d-4790-4c3a-b117-024d3e241e70" />
+
 *Sélection du modèle Llama-3.1-8b-instant*
 
-![Groq Connection Success](screenshots/groq-success.png)
+<img width="1358" height="736" alt="Capture d&#39;écran 2025-11-27 103345" src="https://github.com/user-attachments/assets/9538ee77-928c-492b-a096-da4a9d5d63d2" />
 *Confirmation : "Connection tested successfully"*
 
 ### 8. Configuration Memory
-![Memory Options](screenshots/memory-options.png)
+<img width="1917" height="972" alt="Capture d&#39;écran 2025-11-27 105148" src="https://github.com/user-attachments/assets/3c236e40-470a-4baa-bcd4-b43c327917af" />
+
 *Options de mémoire disponibles : Simple Memory, MongoDB, PostgreSQL, etc.*
 
 ### 9. Workflow Complet
-![Complete Workflow](screenshots/complete-workflow.png)
+<img width="851" height="574" alt="Capture d&#39;écran 2025-11-27 103934" src="https://github.com/user-attachments/assets/7fe3e5d9-a28c-40e0-a720-045a0a7b57d0" />
+
 *Vue d'ensemble du workflow avec tous les nodes connectés*
 
 ### 10. Tests et Résultats
-![Chat Test 1](screenshots/test-2.png)
+<img width="526" height="592" alt="Capture d&#39;écran 2025-11-27 131601" src="https://github.com/user-attachments/assets/7e68229c-b7aa-486c-8a3b-12c249774b05" />
+
 *Test : "quel est le projet fikrbalance?" - Réponse contextuelle personnalisée*
 
-![Chat Test 2](screenshots/test-3.png)
+<img width="521" height="342" alt="Capture d&#39;écran 2025-11-27 131631" src="https://github.com/user-attachments/assets/7b46d45c-b637-4826-9883-2c546c6ab7d2" />
+
 *Test : "quel est mon statut?" - Le bot comprend le contexte de l'utilisateur*
 
-![Chat Test 3](screenshots/test-4.png)
+<img width="536" height="522" alt="Capture d&#39;écran 2025-11-27 131705" src="https://github.com/user-attachments/assets/f57216b9-3d33-4fa7-841b-b012c4cf084f" />
 *Test : "je cherche un emploi/stage PFE" - Conseils basés sur le profil*
 
-![Chat Test 4](screenshots/test-5.png)
+<img width="549" height="404" alt="Capture d&#39;écran 2025-11-27 131732" src="https://github.com/user-attachments/assets/5bc6d392-ae45-45d3-bf3a-44aedcc5f621" />
 *Test de limite : "quelle est ma couleur préférée?" - Le bot respecte les contraintes*
 
 ### 11. Workflow Activé
-![Workflow Active](screenshots/workflow-activated.png)
+<img width="594" height="278" alt="Capture d&#39;écran 2025-11-27 130656" src="https://github.com/user-attachments/assets/82ac2f60-a548-4004-86d9-1909658e7ab9" />
+
 *Notification de workflow activé avec compteur d'exécutions*
 
 ##  Réalisations Phase 1
@@ -150,7 +163,7 @@ j'ai inséré quelques informations à propos de moi,mon niveau,mes projets acad
 -  Validation du comportement avec contraintes
 -  Interface de chat fonctionnelle et accessible
 
-## 🔄 Phase 2 : Intégration RAG (En cours)
+##  Phase 2 : Intégration RAG (En cours)
 
 ### Objectif
 Enrichir le chatbot avec la capacité de récupérer des informations depuis des documents (PDF, base de connaissances) pour des réponses plus contextuelles et précises.
@@ -162,7 +175,7 @@ Enrichir le chatbot avec la capacité de récupérer des informations depuis des
 - [ ] Tests de récupération d'information
 - [ ] Optimisation de la pertinence
 
-## 📝 Leçons Apprises
+##  Leçons Apprises
 ### Points Positifs
 - **N8N est très intuitif** : L'interface visuelle facilite grandement la création de workflows
 - **Documentation claire** : Les guides N8N sont bien structurés
@@ -180,7 +193,9 @@ Enrichir le chatbot avec la capacité de récupérer des informations depuis des
 - Tester d'autres modèles LLM (GPT-4, Claude, etc.)
 - Créer une interface custom plus élaborée
 
-## 🚀 Installation et Utilisation
+##  Installation et Utilisation
+voila le workflow que j'ai fait pour l'indexation,mais il manque encore de configuration à faire 
+<img width="1830" height="805" alt="Capture d&#39;écran 2025-11-27 151152" src="https://github.com/user-attachments/assets/7836899b-244c-46c4-afe3-2770430321fe" />
 
 
 ### Configuration Groq
@@ -189,23 +204,23 @@ Enrichir le chatbot avec la capacité de récupérer des informations depuis des
 3. Dans N8N : Credentials → Groq → Ajouter API Key
 4. Tester la connexion
 
-## 📚 Ressources Utilisées
+##  Ressources Utilisées
 
 - [Documentation N8N](https://docs.n8n.io/)
 - [Groq Documentation](https://console.groq.com/docs)
 - [Guide : Créer un prompt système efficace](https://docs.n8n.io/guides/)
 - Tutoriels YouTube sur N8N AI Agents
 
-## 🎓 Contexte du projet
+##  Contexte du projet
 Ce mini-projet a été réalisé dans le cadre de développer mes compétences et se familiariser avec n8n.io
 
-## 👤 Auteur
+##  Auteur
 
 **Amira Trabelsi**  
 Étudiante en 3ème année Licence ingénierie des réseaux et systèmes informatiques  - Onstitut Supérieur d'Informatique  
 Recherche de stage PFE en Intelligence Artificielle ,virtualisation et  Cloud
 
-## 📄 Licence
+##  Licence
 
 Projet éducatif à but d'apprentissage.
 
